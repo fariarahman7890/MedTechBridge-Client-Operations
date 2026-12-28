@@ -1,0 +1,105 @@
+{
+  "reference_time": "2026-01-10T12:00:00+00:00",
+  "metrics": {
+    "clients": 36,
+    "tickets": 72,
+    "active": 46,
+    "overdue": 39,
+    "by_region": {
+      "Europe": 13,
+      "South Asia": 10,
+      "Americas": 13,
+      "East Asia": 10,
+      "Africa": 13,
+      "Middle East": 13
+    },
+    "by_state": {
+      "waiting_client": 18,
+      "in_progress": 9,
+      "closed": 14,
+      "resolved": 12,
+      "open": 19
+    }
+  },
+  "requirement": {
+    "deployment": "cloud",
+    "language": "English",
+    "budget": 8000,
+    "features": [
+      "api",
+      "audit"
+    ]
+  },
+  "matches": [
+    {
+      "id": "P01",
+      "name": "Connect Hub Cloud",
+      "eligible": true,
+      "coverage": 100.0,
+      "missing_features": [],
+      "constraints": [],
+      "annual_cost": 6500
+    },
+    {
+      "id": "P05",
+      "name": "Partner Portal",
+      "eligible": false,
+      "coverage": 100.0,
+      "missing_features": [],
+      "constraints": [
+        "over budget"
+      ],
+      "annual_cost": 11000
+    },
+    {
+      "id": "P02",
+      "name": "Connect Hub Local",
+      "eligible": false,
+      "coverage": 100.0,
+      "missing_features": [],
+      "constraints": [
+        "deployment incompatible",
+        "over budget"
+      ],
+      "annual_cost": 9600
+    },
+    {
+      "id": "P04",
+      "name": "FieldDesk Cloud",
+      "eligible": false,
+      "coverage": 50.0,
+      "missing_features": [
+        "api"
+      ],
+      "constraints": [],
+      "annual_cost": 3600
+    },
+    {
+      "id": "P06",
+      "name": "Documentation Vault",
+      "eligible": false,
+      "coverage": 50.0,
+      "missing_features": [
+        "api"
+      ],
+      "constraints": [
+        "deployment incompatible"
+      ],
+      "annual_cost": 7200
+    },
+    {
+      "id": "P03",
+      "name": "FieldDesk Local",
+      "eligible": false,
+      "coverage": 0.0,
+      "missing_features": [
+        "api",
+        "audit"
+      ],
+      "constraints": [
+        "deployment incompatible"
+      ],
+      "annual_cost": 4200
+    }
+  ]
+}
