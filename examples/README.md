@@ -1,0 +1,1 @@
+The demo report uses a fixed synthetic seed and reference time. It contains 36 fictional partners, 72 fictional support requests, 46 active requests, and 39 overdue active requests under invented SLA rules. The values are not company performance measures. Reproduce with python -m app --output output/demo.json.
